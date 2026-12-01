@@ -1,0 +1,42 @@
+
+.main_container_map_field{
+    display: flex;
+    flex-direction: row;
+    margin: 10%;
+    font-family: "Bai Jamjuree";
+    border-radius: 30px;
+    box-shadow: 2px 6px 9px rgba(0, 0, 0, 0.4);
+}
+
+.horizontal_rule{
+    width: 500px;
+    border-width: 9px;
+    border-top-style:dotted ;
+    border-style: double;
+}
+
+.field_info_section{
+    box-sizing: border-box;
+    padding: 40px;
+    
+}
+
+.field_info_activities{
+    margin-top: 40px;
+}
+
+.activity_table{
+    width: 500px;
+}
+
+table,th, td, tr{
+    border-collapse: collapse;
+}
+
+tr:nth-child(even) {
+    background-color: #cacaca;
+  }
+
+.add_button_sec{
+    margin-top: 20px;
+}

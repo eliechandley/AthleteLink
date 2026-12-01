@@ -1,0 +1,183 @@
+.feed_container{
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.4);
+    font-family: "Bai Jamjuree";
+    box-sizing: border-box;
+    background: linear-gradient(104.27deg, #D9D9D9 -3.73%, #D9D9D9 63.9%, rgba(27, 109, 105, 0.68) 136.49%), #FFFFFF;
+    margin: 7% 0;
+}
+
+.feed_header{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    background-color: #000;
+    border-radius: 20px 20px 0 0;
+}
+
+/* .middle_section{
+    background: linear-gradient(104.27deg, #D9D9D9 -3.73%, #D9D9D9 63.9%, rgba(27, 109, 105, 0.68) 136.49%), #FFFFFF;
+} */
+.feed_header p{
+    margin: 0 10px;
+    padding: 0;
+    line-height: 55px;
+    color: #fff;
+}
+
+.feed_content{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin: 10% auto;
+}
+
+.feed_footer{
+    margin-top: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 0 0 20px 20px;
+}
+
+.people_feed,
+.comment_feed{
+    padding-top: 10px;
+    margin: 0;
+    display: flex;
+    align-self: center;
+    justify-content: baseline;
+}
+
+.feed_edit{
+    display: flex;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    justify-content: center;
+    width: 100px;
+
+}
+
+.feed_edit > div {
+    margin-left: 10px;
+}
+
+.feed_edit_icon{
+    margin-top: 10px;
+}
+
+.participants_list_container{
+    margin: 20% auto;
+    box-sizing: border-box;
+    height: 50vh;
+    width: 34vw;
+    overflow: scroll;
+    font-family: "Bai Jamjuree";
+    background-color: rgb(214, 214, 214);
+    border-radius: 20px;
+    color: #000;
+}
+
+.participant_box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: baseline;
+    padding: 5px;
+}
+
+.participant_box:hover{
+    background-color: rgba(240, 244, 255, 0.221);
+}
+
+.participant_name p{
+    margin: 0;
+    padding: 0;
+}
+
+.participant_name{
+    margin-left: 10px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.participant_box_header{
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    background-color: #000;
+    color: #fff;
+}
+
+.participant_box_content{
+    padding: 8px;
+}
+
+.participant_box_content hr{
+    margin: 0;
+    padding: 0;
+}
+
+.comment_list_container{
+    margin: 20% auto;
+    box-sizing: border-box;
+    height: 50vh;
+    width: 34vw;
+    overflow: scroll;
+    font-family: "Bai Jamjuree";
+    background-color: rgb(214, 214, 214);
+    border-radius: 20px;
+    color: #000;
+}
+
+.comment_box_header{
+    padding: 10px;
+    height: 40px;
+}
+
+.comment_box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: baseline;
+    padding: 5px;
+}
+
+.comment_content{
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: auto;
+    width: 100%;
+}
+.comment_content p{
+    margin: 0;
+    padding: 0;
+}
+
+.comment_content_header{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    font-size: 10px;
+}
+
+.comment_content_body{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.comment_content_body p{
+    font-size: 14px;
+}

@@ -1,0 +1,37 @@
+.form-input{
+    display: flex;
+    flex-direction: column;
+    width: 343px;
+    box-sizing: border-box;
+}
+
+.form-input input{
+    border-radius: 5px;
+    padding: 10px 10px;
+    border: 1px solid gray;
+    margin: 10px 0;
+}
+
+.form-input label{
+    color: gray;
+}
+
+.form-input input:focus{
+    outline-color: #276C7B;
+    border: solid 2px #276C7B;
+}
+
+.form-input span{
+    color: red;
+    font-size: 12px;
+    padding: 3px;
+    display: none;
+}
+
+.form-input input:invalid[focused="true"] ~ span{
+    display: block;
+}
+
+.form-input input:invalid[focused="true"]{
+    outline-color: red;
+}

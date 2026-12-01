@@ -1,0 +1,40 @@
+.salutation{
+    display: block;
+    height: 144px;
+    margin: 6% 115px;
+    text-align: center;
+    align-items: center;
+    padding: 20px 201px;
+    background: linear-gradient(180deg, #0d1f2a 0%, rgba(38, 20, 89, 0.735) 100%);
+    border-radius: 20px;
+}
+
+.salutation h1{
+    margin: auto 0;
+    color: #ffff;
+    font-family: 'Bai Jamjuree';
+    font-style: normal;
+    font-weight: 700;
+}
+
+.fields_header_container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 7% 115px 2%;
+}
+
+.fields_cards_container{
+    margin-left: 115px;
+    margin-right: 115px;
+}
+
+.pagination{
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.field_link{
+    text-decoration: none;
+}

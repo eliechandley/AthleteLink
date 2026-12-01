@@ -1,0 +1,44 @@
+.form-box{
+    height: 600px;
+    width: 700px;
+    align-self: center;
+    margin: 8% auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 50px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    font-family: "Bai Jamjuree";
+    background-color: #ffffff41;
+}
+
+.schedule_button{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.button_schedule{
+    border-radius: 10px;
+    display: block;
+    width: 120px;
+    height: 40px;
+    background-color: white;
+}
+
+.button_schedule:hover{
+    background-color: #000;
+    color: #ffff;
+    border: none;
+}
+
+.schedule_box{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.schedule_box > div{
+    margin: 20px;
+}

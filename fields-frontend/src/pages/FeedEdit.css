@@ -1,0 +1,19 @@
+.edit_schedule_button{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.cancel_button_schedule{
+    border-radius: 10px;
+    display: block;
+    width: 120px;
+    height: 40px;
+    background-color: white;
+    border-color: #DF2E38;
+}
+
+.cancel_button_schedule:hover{
+    background-color: #DF2E38;
+    color: white;
+}

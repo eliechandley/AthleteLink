@@ -1,0 +1,208 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.home_navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 100px;
+    box-sizing: border-box;
+    background: transparent;
+    width: 100vw;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    background-color: rgba(8, 3, 22, 0.865);
+    z-index: 100;
+}
+
+.home_brand_logo {
+    text-decoration: none;
+    margin-left: 115px;
+}
+
+.home_brand_logo h1 {
+    margin-top: 10px;
+    color: #FFFFFF;
+}
+
+.home_brand_logo a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Bai Jamjuree";
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 56px;
+}
+
+.home_brand_logo a:hover {
+    color: rgb(177, 177, 177);
+}
+
+.home_menu_icon {
+    display: none;
+}
+
+.home_close_button {
+    display: none;
+}
+
+.home_nav_links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 50px;
+    width: 597px;
+    height: 47px;
+    box-sizing: border-box;
+    margin-right: 115PX;
+    position: relative;
+    z-index: 1;
+    justify-content: stretch;
+}
+
+.home_links_nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.home_links_test {
+    display: none;
+    list-style: none;
+}
+
+.home_links_test li {
+    display: block;
+}
+
+.home_links_test li a {
+    text-decoration: none;
+    font-family: "Bai Jamjuree";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 40px;
+    color: #ffff;
+}
+
+.home_nav_links li {
+    display: inline;
+    line-height: 47px;
+    text-align: center;
+}
+
+.home_opacity {
+    width: inherit;
+    display: flex;
+    height: 47px;
+    border-radius: inherit;
+    background-color: rgba(13, 12, 12, 0.3);
+    z-index: 2;
+    position: relative;
+}
+
+
+.home_block_links {
+    width: inherit;
+    display: flex;
+    height: inherit;
+    border-radius: inherit;
+    z-index: 3;
+    position: relative;
+}
+
+.home_nav_links li a {
+    text-decoration: none;
+    padding: 0 12px 0;
+    color: #FFFFFF;
+    font-family: 'Bai Jamjuree';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 40px;
+    display: inline-block;
+    height: 100%;
+    line-height: 47px;
+}
+
+.home_nav_links li a:hover {
+    background-color: #FFFFFF;
+    color: #000;
+    border-radius: 50px;
+}
+
+.home_account {
+    display: flex;
+    margin-left: auto;
+    cursor: pointer;
+    border-radius: 50px;
+    content: normal;
+    height: 100%;
+    justify-content: center;
+}
+
+.home_account:hover {
+    background-color: #FFFFFF;
+}
+
+.home_profile_pic{
+    margin-top: 4px;
+}
+
+@media (max-width: 1100px) {
+    .home_nav_links {
+        display: none;
+    }
+
+    .home_close_button{
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 20px;
+        cursor: pointer;
+        z-index: 10;
+    }
+    .home_links_test {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: absolute;
+        right: 0;
+        height: 100vh;
+        width: 70vw;
+        background-color: rgb(8, 3, 22);
+        overflow: visible;
+        z-index: 10;
+        cursor: pointer;
+    }
+    .burger_signout{
+        z-index: 2;
+    }
+
+    .home_links_test :not(:nth-child(1)){
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+    .home_brand_logo {
+        margin: 0 0 0 10px;
+    }
+
+    .home_menu_icon {
+        display: block;
+        cursor: pointer;
+        margin: 0 10px 0 0;
+        border-radius: 8px;
+        outline: 5px solid #FFFFFF;
+        offset: 3px;
+
+    }
+
+    .home_menu_icon:hover {
+        outline-color: #000;
+    }
+}

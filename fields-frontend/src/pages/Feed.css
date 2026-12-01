@@ -1,0 +1,25 @@
+.main_feed_container{
+    margin-top: 7%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+}
+
+li{
+    list-style: none;
+}
+
+.empty_feed{
+    display: block;
+    text-align: center;
+    margin: auto auto;
+    justify-content: center;
+    font-family: "Bai Jamjuree";
+    height: 30vh;
+    padding: 40px;
+}
+
+.empty_feed * {
+    margin: 15px;
+}

@@ -1,0 +1,101 @@
+footer {
+    background: linear-gradient(177.16deg, rgba(10, 8, 23, 0.928) 2.36%, rgba(30, 6, 6, 0.505) 326.65%);
+    color: #ffff;
+    font-family: 'Bai Jamjuree';
+    font-weight: 700;
+    font-style: normal;
+    margin-top: 5%;
+    padding: 40px;
+}
+
+footer li {
+    list-style: none;
+}
+
+.footer_header{
+    margin-bottom: 40px;
+}
+.main_container{
+    display: flex;
+    flex-direction: column;
+}
+
+.bolded{
+    font-weight: 600;
+}
+
+.link_list {
+    display: block;
+    margin: 0;
+    padding: 0;
+    font-weight: 600;
+}
+
+
+
+.main_container {
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand_container {
+    display: flex;
+    flex-direction: row;
+}
+
+.brand_info_2, .brand_info_3, .brand_info_4{
+    margin-left: 20%;
+}
+
+.copyright_info {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 60px;
+    font-weight: 600;
+}
+
+.link_list_1{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    padding: 0;
+}
+
+.link_list_1 li{
+    margin-right: 10px;
+}
+
+/* .link_list li:not(:nth-child(1)) {
+    border: 1px solid #ffff;
+    border-style: none none none solid;
+} */
+
+.brand_info_4{
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+@media (max-width: 1100px) {
+    .brand_container {
+        margin: 0 10px;
+    }
+}
+
+
+/* @media (max-width: 650px){
+    .brand_container{
+        margin: 0 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 40px;
+        margin: auto;
+        text-align: center;
+    }
+
+} */
