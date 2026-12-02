@@ -18,7 +18,45 @@ The platform simplifies the process of organizing sporting events by allowing us
 
 Built using the MERN stack, AthleteLink combines an interactive frontend, RESTful APIs, user authentication, and database management into a centralized platform for recreational sports.
 
+## Application Preview
+
+### Home Page
+Discover AthleteLink and connect with your local sports community.
+![Home Page](screenshots/home.png)
+
+### Activity Feed
+Explore available pickup games and join scheduled activities.
+![Activity Feed](screenshots/feed.png)
+
+
+### Field Discovery
+Browse sports facilities and find your next game location.
+![Fields Page](screenshots/fields.png)
+
+
+### Field Details
+Explore individual sports facilities and location information.
+![Field Details](screenshots/field-details.png)
+
+
+### Schedule a Game
+Create pickup games by selecting a location, date, and time.
+![Schedule Game](screenshots/schedule.png)
+
+
+### User Profile
+Manage personal information and account settings.
+![User Profile](screenshots/profile.png)
+
+
+### Authentication
+Register an account or sign in to access the platform.
+![Authentication](screenshots/auth.png)
+
+
 ## Features
+
+
 
 ### User Authentication
 - User registration and login
@@ -26,11 +64,15 @@ Built using the MERN stack, AthleteLink combines an interactive frontend, RESTfu
 - Password hashing using bcrypt
 - Protected routes and authorization middleware
 
+
+
 ### Game Management
 - Create and schedule pickup games
 - Select game locations, dates, and times
 - Discover and join existing activities
 - Edit and manage scheduled activities
+
+
 
 ### Field Discovery
 - Browse sports fields across New York
@@ -38,6 +80,8 @@ Built using the MERN stack, AthleteLink combines an interactive frontend, RESTfu
 - View field names and address information
 - Select sports facilities when scheduling games
 - Google Maps integration in development
+
+
 
 ### User Profiles
 - View and manage personal profiles
